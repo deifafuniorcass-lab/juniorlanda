@@ -1,1 +1,1 @@
-alert('booting up.....@#')
+alert('booting up.....@#  ')
